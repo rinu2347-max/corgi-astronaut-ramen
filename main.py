@@ -449,7 +449,8 @@ def floating_bits():
     # broth droplets drifting up
     for x, y, r in ((700, 600, 13), (636, 668, 10), (742, 500, 9),
                     (580, 560, 8), (902, 470, 11), (950, 580, 8),
-                    (660, 380, 7), (560, 760, 9)):
+                    (660, 380, 7), (560, 760, 9), (756, 842, 8),
+                    (618, 470, 6)):
         circle(x, y, r, BROTH)
         circle(x - r // 3, y - r // 3, max(2, r // 3), C("#ffd9a0"))
     # carrot slices with green tops
